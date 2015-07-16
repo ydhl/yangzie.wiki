@@ -1,1 +1,5 @@
-Welcome to the yangzie wiki!
+目录
+
+***
+
+[[下载及安装yanngzieMVC]]
